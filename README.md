@@ -92,3 +92,11 @@ cargo test --locked --manifest-path service/Cargo.toml
 
 The integration test exercises authentication, project isolation, and namespace
 migration against a loopback Mem0 fixture.
+
+## Independent publication
+
+This repository publishes its own release pointer in [marketplace.json](marketplace.json).
+Atelier discovers it through the alexandrie-dev organization and the atelier-plugin
+repository topic. After committing and checking runtime files locally, use
+`scripts/publish-plugin.py` from an Atelier checkout to prepare the next publication,
+then commit and push it here. No central catalog or bundled list needs updating.

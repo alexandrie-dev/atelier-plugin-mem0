@@ -1,0 +1,12 @@
+{
+  "id": "mem0",
+  "name": "Mem0 Memory",
+  "description": "Personal and project memory. Requires an Atelier build with external memory provider support.",
+  "version": "0.1.0",
+  "commit": "499fb92b517df4e5e2582f238c8d8643fdff52f6",
+  "digest": "sha256:59c562a6a2855c476c78ecb529e36d3a66650f446e2a4bf07cc11fe115d70987",
+  "permissions": [
+    "page"
+  ],
+  "repository": "alexandrie-dev/atelier-plugin-mem0"
+}
