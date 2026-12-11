@@ -112,7 +112,7 @@ pub fn pair(home: &Path, settings: &Settings, standalone: bool) -> Result<String
         "id": PLUGIN_ID,
         "name": "Mem0 Memory",
         "version": env!("CARGO_PKG_VERSION"),
-        "repository": "https://github.com/alexandrie-dev/ah-plugins/tree/main/mem0",
+        "repository": "https://github.com/alexandrie-dev/atelier-plugin-mem0",
         "token": token,
         "credentialRef": settings.credential_ref,
         "packageDigest": package_digest,
