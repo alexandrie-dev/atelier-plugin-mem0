@@ -17,7 +17,7 @@ extracts the executable, and starts the service for the current profile. Pi and
 Codex use the same service and the same project memory in that profile.
 
 For manual setup on Linux or macOS with provider protocol v1, download and
-extract the [release archive](https://github.com/alexandrie-dev/ah-plugins/releases/tag/mem0-v0.1.1),
+extract the [release archive](https://github.com/alexandrie-dev/atelier-plugin-mem0/releases/tag/mem0-v0.1.1),
 install the extracted folder in **Plugins → Install from folder** on Linux, and create `atelier-memory.json` in the active engine data folder.
 Pass that exact folder to the service, then restart Atelier. On macOS use
 `--standalone` for manual Unix-socket registration.
@@ -82,8 +82,7 @@ new chat for memory if the old chat lacks a stable Atelier project scope.
 
 From this directory, run `./build-package.sh <output-directory>`. The archive
 contains the verified UI entry and the native service for the build machine's
-platform. The service source and Cargo lockfile live in `service/`. The GitHub workflow builds
-and exercises native archives for Linux x86-64 and ARM64, macOS Apple Silicon, and Windows x64. Run `python3 smoke-managed.py <archive>` to verify the packaged executable.
+platform. The service source and Cargo lockfile live in `service/`. Build and check native archives locally for each supported target before publishing. Run `python3 smoke-managed.py <archive>` to verify the packaged executable.
 
 Run the local tests from this directory.
 
